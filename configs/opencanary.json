@@ -1,0 +1,18 @@
+{
+  "device.node_id": "opencanary-raspi",
+  "logger": {
+    "class": "PyLogger",
+    "kwargs": {
+      "handlers": {
+        "file": {
+          "class": "logging.FileHandler",
+          "filename": "/var/tmp/opencanary.log"
+        }
+      }
+    }
+  },
+  "ssh.enabled": true,
+  "ftp.enabled": true,
+  "http.enabled": true,
+  "mysql.enabled": false
+}

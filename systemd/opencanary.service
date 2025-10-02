@@ -1,0 +1,13 @@
+[Unit]
+Description=OpenCanary Honeypot
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/opencanary-raspberrypi-honeypot
+ExecStart=/home/pi/opencanary-venv/bin/opencanaryd --start
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
